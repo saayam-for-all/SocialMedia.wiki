@@ -6,7 +6,7 @@ Official Website: https://saayamforall.org/
 
 | Platform   | Handle        | URL                                                                 | Primary Owner | Backup Owner | Notes           |
 |------------|---------------|---------------------------------------------------------------------|---------------|--------------|-----------------|
-| LinkedIn   | Saayam For All | https://www.linkedin.com/company/saayamforall/ | - | - | Official page |
+| LinkedIn   | Saayam For All | https://www.linkedin.com/company/saayamforall/ | Rao K Bhethanabotla (Super Admin), Rashmi Bilaskar (Super Admin) | Saket Thorat (Content Admin) | Official page |
 | Facebook   | - | - | -             | -            | - |
 | Instagram  | @saayamforall | https://www.instagram.com/saayamforall/ | - | - | For Promotional and Marketing content |
 | X (Twitter)| - | - | - | - | - |
