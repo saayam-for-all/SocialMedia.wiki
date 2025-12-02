@@ -1,16 +1,19 @@
 **Welcome to the SocialMedia wiki!**
 
 Official Website: https://saayamforall.org/
-> Central list of our official social handles and who can post to them.  
+> Central list of our official social handles and who can post to them.
 > Do **NOT** paste passwords here. Owners can grant posting access directly.
 
-| Platform   | Handle        | URL                                                                 | Primary Owner | Backup Owner | Notes           |
-|------------|---------------|---------------------------------------------------------------------|---------------|--------------|-----------------|
-| LinkedIn   | Saayam For All | https://www.linkedin.com/company/saayamforall/ | Rao K Bhethanabotla (Super Admin), Rashmi Bilaskar (Super Admin) | Saket Thorat (Content Admin) | Official page |
-| Facebook   | - | - | -             | -            | - |
-| Instagram  | @saayamforall | https://www.instagram.com/saayamforall/ | - | - | For Promotional and Marketing content |
-| X (Twitter)| - | - | - | - | - |
-| YouTube    | Saayam For All | https://youtube.com/@saayamforall1?si=WVqL_ZzLN1RwkSyz | - | - | Channel active |
-| Others     | - | - | - | - | (future use) |
+| Platform       | Handle / Page Name      | URL                                                                | Primary Owner                                                   | Backup Owner     | Notes                                                     |
+|----------------|--------------------------|--------------------------------------------------------------------|------------------------------------------------------------------|------------------|-----------------------------------------------------------|
+| LinkedIn       | Saayam For All           | https://www.linkedin.com/company/saayamforall/                    | Rao K Bhethanabotla (Super Admin), Rashmi Bilaskar (Super Admin) | Saket Thorat     | Official page                                             |
+| Facebook       | Saayam For All           | *URL to be added*                                                  | Rao K Bhethanabotla, Anisha Kaul, Rashmi Bilaskar, Manoj Mullapudi                                                     | Saket Thorat | Refer credentials Document                       |
+| Instagram      | @saayamforallorg         | *URL to be added*                                                  | Rao K Bhethanabotla, Anisha Kaul, Rashmi Bilaskar, Manoj Mullapudi                                                    |Saket Thorat | Created via Facebook login                                |
+| TikTok         | @saayamforallorg         | *URL to be added*                                                  | Rao K Bhethanabotla, Anisha Kaul, Rashmi Bilaskar, Manoj Mullapudi                                                     | Saket Thorat | Created via Facebook login                       |
+| Pinterest      | Saayam For All           | *URL to be added*                                                  | Rao K Bhethanabotla, Anisha Kaul, Rashmi Bilaskar, Manoj Mullapudi                                                     | Saket Thorat| Newly created account (Refer credentials Document)                                     |
+| Nextdoor       | Saayam For All           | *URL to be added*                                                  | Rao K Bhethanabotla, Anisha Kaul, Rashmi Bilaskar, Manoj Mullapudi | Saket Thorat     | Page previously existed                    |
+| X (Twitter)    | SaayamForAll             | *URL pending confirmation*                                         | Rishitha Rapuri (to confirm)                                   | -                | Existing account found; password pending                  |
+| YouTube        | Saayam For All           | https://youtube.com/@saayamforall1?si=WVqL_ZzLN1RwkSyz            | Rao K Bhethanabotla                                                | Anisha Kaul, Rashmi Bilaskar                 | Channel active; used for homepage video                   |
+| Others         | -                        | -                                                                  | -                                                                | -                | Future use                                                |
 
 
