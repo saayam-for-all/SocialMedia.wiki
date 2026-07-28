@@ -1,6 +1,7 @@
 **Welcome to the SocialMedia wiki!**
 
 Saayam For All: (https://saayamforall.org/)
+
 Our 5 min YouTube video: (https://www.youtube.com/watch?v=zupN0-zXrLQ&t=1s)
 
 > Central list of our official social handles and who can post to them.
